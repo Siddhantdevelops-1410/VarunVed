@@ -3,8 +3,7 @@
   <img src="banner.png" alt="Varun Ved Banner" width="100%">
 </p>
 
-<h1 align="center">VARUN VED</h1>
-<h3 align="center">Every Drop. Look Closer.</h3>
+
 
 # VARUN VED
 
